@@ -1,0 +1,130 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-navy: #082c4c;
+	--color-red: #f03856;
+	--color-sky: #25b5e9;
+	--color-offwhite: #f1f5f7;
+
+	--font-display: 'Knockout 90 A', 'Knockout 90 B', 'GT-Walsheim_bold', Impact, sans-serif;
+	--font-body: 'GT-Walsheim_regular', system-ui, sans-serif;
+}
+
+@font-face {
+	font-family: 'GT-Walsheim_bold';
+	src: url('/fonts/GT-Walsheim/GT-Walsheim-Bold.otf');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'GT-Walsheim_regular';
+	src: url('/fonts/GT-Walsheim/GT-Walsheim-Regular.otf');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'GT-Walsheim_medium';
+	src: url('/fonts/GT-Walsheim/GT-Walsheim-Medium.otf');
+	font-weight: normal;
+	font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	overflow-x: hidden;
+	-webkit-font-smoothing: antialiased;
+	font-family: var(--font-body);
+}
+
+h1,
+h2 {
+	font-family: var(--font-display);
+	font-weight: normal;
+	margin: 0;
+}
+
+h1 {
+	font-size: clamp(80px, 14vw, 180px);
+	line-height: 0.78;
+	margin-bottom: 30px;
+	color: #f1f5f7;
+}
+
+h2 {
+	font-size: clamp(50px, 8vw, 100px);
+	line-height: 0.76;
+	margin-bottom: 60px;
+	color: #f1f5f7;
+}
+
+.site-wrapper {
+	min-height: 100vh;
+	overflow-x: clip;
+	transition: background-color 0.5s ease;
+}
+
+.reveal {
+	opacity: 0;
+	transform: translateY(40px);
+	transition:
+		opacity 0.6s ease,
+		transform 0.6s ease;
+}
+
+.reveal.visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.reveal-d1 {
+	transition-delay: 100ms;
+}
+.reveal-d2 {
+	transition-delay: 200ms;
+}
+.reveal-d3 {
+	transition-delay: 300ms;
+}
+
+.btn-cta {
+	display: inline-block;
+	padding: 26px 39px;
+	border: 1px solid rgba(241, 245, 247, 0.4);
+	color: #f1f5f7;
+	font-family: var(--font-body);
+	font-size: 14px;
+	letter-spacing: 2px;
+	font-weight: 500;
+	text-decoration: none;
+	cursor: pointer;
+	transition:
+		border-color 1s,
+		color 1s,
+		box-shadow 0.9s,
+		background-color 1s;
+}
+
+.btn-cta:hover {
+	border-color: rgba(241, 245, 247, 0.8);
+	box-shadow: 0 0 20px rgba(241, 245, 247, 0.08);
+}
+
+.btn-cta-blue {
+	color: #25b5e9;
+	border-color: rgba(37, 181, 233, 0.4);
+}
+
+.btn-cta-blue:hover {
+	border-color: rgba(37, 181, 233, 0.8);
+	box-shadow: 0 0 20px rgba(37, 181, 233, 0.08);
+}
